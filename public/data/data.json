@@ -1,0 +1,235 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "title": "Design",
+      "description": "We create modern UI/UX designs for brands.",
+      "icon": "MdOutlineDesignServices"
+    },
+    {
+      "id": 2,
+      "title": "Development",
+      "description": "We build scalable web applications.",
+      "icon": "LuBlocks"
+    },
+    {
+      "id": 3,
+      "title": "Digital Marketing",
+      "description": "We grow your business through digital channels.",
+      "icon": "FaLaptopHouse"
+    }
+  ],
+   "portfolio": [
+    {
+      "id": 1,
+      "title": "Brand Identity Project",
+      "image": "https://lifestorebrigg.com/cdn/shop/products/image_55ba1c17-4167-4f5e-a4d9-48c28adf2ec7_1024x1024@2x.heic?v=1676390051",
+      "categories": ["Design", "Branding"]
+    },
+    {
+      "id": 2,
+      "title": "E-Commerce Website",
+      "image": "https://s3-alpha.figma.com/hub/file/2845402850/fd8afed2-6620-4af8-9891-e476b3a19c9e-cover.png",
+      "categories": ["Development", "UI/UX"]
+    },
+    {
+      "id": 3,
+      "title": "Brand Identity Project",
+      "image": "https://i.pinimg.com/736x/9a/03/c1/9a03c1841254aec25456337b62de0b8f.jpg",
+      "categories": ["Design", "Branding"]
+    },
+    {
+      "id": 4,
+      "title": "E-Commerce Website",
+      "image": "https://s3-alpha.figma.com/hub/file/2845402850/fd8afed2-6620-4af8-9891-e476b3a19c9e-cover.png",
+      "categories": ["Development", "UI/UX"]
+    },
+     {
+      "id": 5,
+      "title": "Brand Identity Project",
+      "image": "https://i.pinimg.com/736x/9a/03/c1/9a03c1841254aec25456337b62de0b8f.jpg",
+      "categories": ["Design", "Branding"]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "designation": "CEO",
+      "company": "Tech Corp",
+      "review": "Amazing service and great support.",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "Sarah Smith",
+      "designation": "Manager",
+      "company": "Creative Studio",
+      "review": "Highly professional team.",
+      "rating": 4
+    },
+    {
+      "id": 3,
+      "name": "John Doe",
+      "designation": "CEO",
+      "company": "Tech Corp",
+      "review": "Amazing service and great support.",
+      "rating": 5
+    },
+    {
+      "id": 4,
+      "name": "Sarah Smith",
+      "designation": "Manager",
+      "company": "Creative Studio",
+      "review": "Highly professional team.",
+      "rating": 4
+    },
+    {
+      "id": 5,
+      "name": "John Doe",
+      "designation": "CEO",
+      "company": "Tech Corp",
+      "review": "Amazing service and great support.",
+      "rating": 5
+    },
+    {
+      "id": 6,
+      "name": "Sarah Smith",
+      "designation": "Manager",
+      "company": "Creative Studio",
+      "review": "Highly professional team.",
+      "rating": 4
+    }
+  ],
+  "team": [
+    {
+      "id": 1,
+      "name": "Emma Watson",
+      "role": "UI Designer",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/073/003/911/small_2x/friendly-businesswoman-character-illustration-of-a-smiling-professional-in-a-suit-a-circular-avatar-icon-vector.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Michael Scott",
+      "role": "Full Stack Developer",
+      "image": "data:image/jpeg;base64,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"
+    },
+    {
+      "id": 3,
+      "name": "Damon Salvatore",
+      "role": "UI Designer",
+      "image": "data:image/jpeg;base64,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"
+    },
+    {
+      "id": 4,
+      "name": "Klaus Michelson",
+      "role": "Full Stack Developer",
+      "image": "data:image/jpeg;base64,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"
+    },
+    {
+      "id": 5,
+      "name": "Caroline",
+      "role": "UI Designer",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/073/003/911/small_2x/friendly-businesswoman-character-illustration-of-a-smiling-professional-in-a-suit-a-circular-avatar-icon-vector.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Elena Gilbert",
+      "role": "Full Stack Developer",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/073/003/911/small_2x/friendly-businesswoman-character-illustration-of-a-smiling-professional-in-a-suit-a-circular-avatar-icon-vector.jpg"
+    }
+  ],
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Top UI Trends in 2026",
+      "date": "2026-02-12",
+      "category": "Design",
+      "image": "https://www.elegantthemes.com/blog/wp-content/uploads/2018/11/shutterstock_1049564585-960.jpg"
+    },
+    {
+      "id": 2,
+      "title": "SEO Best Practices",
+      "date": "2026-02-10",
+      "category": "Marketing",
+      "image": "https://static.wixstatic.com/media/df59d5_b7620913566341d9916271da065c7dec~mv2.png/v1/fill/w_924,h_584,al_c,q_90,enc_avif,quality_auto/df59d5_b7620913566341d9916271da065c7dec~mv2.png"
+    },
+    {
+      "id": 3,
+      "title": "Top UI Trends in 2026",
+      "date": "2026-02-12",
+      "category": "Design",
+      "image": "https://www.elegantthemes.com/blog/wp-content/uploads/2018/11/shutterstock_1049564585-960.jpg"
+    },
+    {
+      "id": 4,
+      "title": "SEO Best Practices",
+      "date": "2026-02-10",
+      "category": "Marketing",
+      "image": "https://static.wixstatic.com/media/df59d5_b7620913566341d9916271da065c7dec~mv2.png/v1/fill/w_924,h_584,al_c,q_90,enc_avif,quality_auto/df59d5_b7620913566341d9916271da065c7dec~mv2.png"
+    },
+    {
+      "id": 5,
+      "title": "Top UI Trends in 2026",
+      "date": "2026-02-12",
+      "category": "Design",
+      "image": "https://www.elegantthemes.com/blog/wp-content/uploads/2018/11/shutterstock_1049564585-960.jpg"
+    }
+  ],
+  "stats": [
+    { "id": 1, "number": 1000, "title": "Clients", "icon":"FaUsers" },
+    { "id": 2, "number": 250, "title": "Projects", "icon":"FaClipboardList" },
+    { "id": 3, "number": 50, "title": "Awards", "icon":"FaAward" },
+    { "id": 4, "number": 120, "title": "Employees", "icon":"RiUserStarFill" }
+  ],
+   "companies": [
+    {
+      "id": 1,
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeNYyTdo89-aM6X1nh3yZsdM1NtxA4whBP5Q&s"
+    },
+    {
+      "id": 2,
+      "logo": "https://img.freepik.com/premium-vector/business-finance-logo-vector-design_1134503-203.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+    {
+      "id": 3,
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyL1aT3ezKPEJrD8GN_M5S37xY1rJGHKYADw&s"
+    },
+    {
+      "id": 4,
+      "logo": "https://media.licdn.com/dms/image/v2/D560BAQEYA-OqxRXcFQ/company-logo_200_200/company-logo_200_200/0/1695635602336?e=2147483647&v=beta&t=jmRtNt_1il0mJZIHsVjHHk4LP4nEJ0xTpG7tmv2Iu84"
+    }
+  ],
+  "menu": [
+    {
+      "id": 1,
+      "title": "Home",
+      "path": "/",
+      "icon": "IoMdHome"
+    },
+    {
+      "id": 2,
+      "title": "About",
+      "path": "/about",
+      "icon": "BsFillQuestionOctagonFill"
+    },
+    {
+      "id": 3,
+      "title": "Services",
+      "path": "/services",
+      "icon": "FaTools"
+    },
+    {
+      "id": 4,
+      "title": "Portfolio",
+      "path": "/portfolio",
+      "icon": "FaUserPlus"
+    },
+    {
+      "id": 5,
+      "title": "Contact",
+      "path": "/contact",
+      "icon": "FaPhone"
+    }
+  ]
+}
